@@ -1,0 +1,15 @@
+name: PartSpec
+repo: https://github.com/rrrrrremy/partspec-mcp
+homepage: https://partspec.dev
+tagline: Login-free MCP server with 13,635 STEP CAD models and 80 parametric generators for hardware assemblies.
+description: >-
+  Remote Streamable HTTP MCP server at https://mcp.partspec.dev/mcp (no login or API key)
+  serving 13,635 STEP CAD models (1,419 default trusted) and 80 parametric OpenCASCADE
+  generators with mounting hole datums, fit checks, 4x4 placement transforms, and SPDX
+  license metadata. Includes a REST API, agent skill, and placement code output for
+  build123d, CadQuery, FreeCAD, and SolidCraft. MIT.
+tags:
+  - mcp
+  - cad
+  - step
+  - hardware
